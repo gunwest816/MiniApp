@@ -1,0 +1,7 @@
+_pycache__/
+.vscode/
+.DS_Store
+*.txt
+config.py
+pycache/
+
