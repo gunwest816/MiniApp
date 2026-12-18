@@ -3,6 +3,11 @@ if (tg) {
 
 tg.ready();
 tg.expand();
+
+tg.MainButton.setText("Надіслати завдання в чат 🚀");
+tg.MainButton.show();
+
+tg.sendData(JSON.stringify(dataToSend));
 }
 const QUEST_TASKS = [
     "Знайди стежку крізь туманний ліс і запали три старі ліхтарі на перехресті.",
